@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIT MATCH - ACADEMIA VIRTUAL</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>FIT MATCH - ACADEMIA VIRTUAL</h1>
+        <p>Encontre a melhor academia, treinadores e preços reais. Matricule-se agora!</p>
+    </header>
+
+    <section id="gym-list">
+        <h2>Lista de Academias e Personais</h2>
+
+        <div class="filters">
+            <div class="search-filter">
+                <input type="text" id="search" placeholder="Buscar academia ou treinador...">
+            </div>
+
+            <div class="location-filter">
+                <div class="field-row">
+                    <button type="button" id="use-my-location" class="secondary">📍 Usar minha localização</button>
+                </div>
+
+                <div class="field-row">
+                    
+<label for="radius">Raio de busca</label>
+<select id="radius">
+    <option value="5" selected>5 km</option>
+    <option value="10">10 km</option>
+    <option value="15">15 km</option>
+    <option value="20">20 km</option>
+</select>
+
+                </div>
+
+                <div class="field-row">
+                    <p id="user-location-hint" class="hint"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="gyms-grid" id="gyms-grid">
+            
+        </div>
+    </section>
+
+
+    <section id="signup-section">
+        <h2>Matricule-se Agora</h2>
+        <form id="signup-form">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="telefone">Telefone/WhatsApp:</label>
+            <input type="tel" id="telefone" required>
+
+            <label for="atividade">Atividade de Interesse:</label>
+            <select id="atividade" required>
+                <option value="">Selecione...</option>
+                <option value="musculacao">Musculação</option>
+                <option value="pilates">Pilates</option>
+                <option value="crossfit">Crossfit</option>
+                <option value="natacao">Natação</option>
+                <option value="funcional">Funcional</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <button type="submit">Enviar Matrícula</button>
+        </form>
+        <div id="form-message"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Academias SJC. Dados de preços são aproximados - confirme diretamente.</p>
+    </footer>
+
+    <script src="js/tcc/script.js"></script>
+</body>
+</html>
